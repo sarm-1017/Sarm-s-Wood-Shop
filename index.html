@@ -319,6 +319,34 @@
     const MAX_PER_PERSON = 10;
     const BSP_MULTIPLIER = 1.75;
     const WIKI_BASE = "https://lumber-tycoon-2.fandom.com/wiki/";
+const WOOD_IMAGES = {
+  "Phantom": "images/phantom.jpg",
+  "Sinister": "images/sinister.jpg",
+  "Spooky": "images/spooky.jpg",
+  "Blue Spruce": "images/blue_spruce.jpg",
+  "Maple": "images/maple.jpg",
+  "Frost": "images/frost.jpg",
+  "Cavecrawler": "images/cavecrawler.jpg",
+  "Gold": "images/gold.jpg",
+  "Zombie": "images/zombie.jpg",
+  "Volcano": "images/volcano.jpg",
+  "Palm": "images/palm.jpg",
+  "Snowglow": "images/snowglow.jpg",
+  "Koa": "images/koa.jpg",
+  "Walnut": "images/walnut.jpg",
+  "Fir": "images/fir.jpg",
+  "Pine": "images/pine.jpg",
+  "Birch": "images/birch.jpg",
+  "Cherry": "images/cherry.jpg",
+  "Elm": "images/elm.jpg",
+  "Oak": "images/oak.jpg",
+};
+
+// In renderProducts(), replace the existing p.image ? ... : generateTreeSVG(...) expression
+// with this:
+${WOOD_IMAGES[p.key]
+  ? `<img src="${WOOD_IMAGES[p.key]}" alt="${p.name}">`
+  : generateTreeSVG(p, isBig)}
 
     const products = [
       { key: "Phantom",     name: "Phantom Wood",     wiki: "Phantom_Wood",     tag: "Truckload", price: 150000, trunk: "#cbd5e1", leaves: "#f8fafc", accent: "#e2e8f0", shape: "crystal", glow: true },
