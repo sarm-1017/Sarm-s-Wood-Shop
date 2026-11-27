@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LT2 Wood Shop</title>
+  <title>Sarm`s Wood Shop</title>
   <style>
     :root {
       --wood-dark: #2c1e16;
@@ -263,7 +263,7 @@
 
   <section class="hero">
     <h1>LT2 Truckload Shop</h1>
-    <p>Pick wood, choose <strong>SingleUnitCut</strong> or <strong>BigSizePlank</strong>, copy &amp; paste order in DM.</p>
+    <p>Pick wood, choose <strong>SingleUnitCut</strong> or <strong>BigSizePlank</strong>, copy &amp; paste order in my post and @ me with it and wait for my response<3.</p>
   </section>
 
   <div class="controls">
@@ -340,26 +340,26 @@
     const WIKI_BASE = "https://lumber-tycoon-2.fandom.com/wiki/";
 
     const products = [
-      { key: "Phantom",     name: "Phantom Wood",     wiki: "Phantom_Wood",     tag: "Truckload", price: 150000, color: "rgb(248, 248, 248)", mat: "foil" },
-      { key: "Sinister",    name: "Sinister Wood",    wiki: "Sinister_Wood",    tag: "Seasonal",  price: 500000, color: "rgb(170, 85, 0)",    mat: "neon" },
-      { key: "Spooky",      name: "Spooky Wood",      wiki: "Spooky_Wood",      tag: "Seasonal",  price: 400000, color: "rgb(170, 85, 0)",    mat: "granite" },
-      { key: "Blue Spruce", name: "Blue Spruce Wood", wiki: "Blue_Spruce_Wood", tag: "Seasonal",  price: 180000, color: "rgb(159, 173, 192)", mat: "wood" },
-      { key: "Maple",       name: "Maple Wood",       wiki: "Maple_Wood",       tag: "Seasonal",  price: 140000, color: "rgb(149, 137, 136)", mat: "wood" },
-      { key: "Frost",       name: "Frost Wood",       wiki: "Frost_Wood",       tag: "Truckload", price: 95000,  color: "rgb(159, 243, 233)", mat: "ice" },
-      { key: "Cavecrawler", name: "Cavecrawler Wood", wiki: "Cavecrawler_Wood", tag: "Truckload", price: 85000,  color: "rgb(16, 42, 220)",   mat: "neon" },
-      { key: "Gold",        name: "Gold Wood",        wiki: "Gold_Wood",        tag: "Truckload", price: 65000,  color: "rgb(226, 155, 64)",  mat: "wood" },
-      { key: "Zombie",      name: "Zombie Wood",      wiki: "Zombie_Wood",      tag: "Truckload", price: 60000,  color: "rgb(52, 142, 64)",   mat: "wood" },
+      { key: "Phantom",     name: "Phantom Wood",     wiki: "Phantom_Wood",     tag: "Truckload", price: 2000000, color: "rgb(248, 248, 248)", mat: "foil" },
+      { key: "Sinister",    name: "Sinister Wood",    wiki: "Sinister_Wood",    tag: "Seasonal",  price: 2000000, color: "rgb(170, 85, 0)",    mat: "neon" },
+      { key: "Spooky",      name: "Spooky Wood",      wiki: "Spooky_Wood",      tag: "Seasonal",  price: 1000000, color: "rgb(170, 85, 0)",    mat: "granite" },
+      { key: "Blue Spruce", name: "Blue Spruce Wood", wiki: "Blue_Spruce_Wood", tag: "Seasonal",  price: 1500000, color: "rgb(159, 173, 192)", mat: "wood" },
+      { key: "Maple",       name: "Maple Wood",       wiki: "Maple_Wood",       tag: "Seasonal",  price: 500000, color: "rgb(149, 137, 136)", mat: "wood" },
+      { key: "Frost",       name: "Frost Wood",       wiki: "Frost_Wood",       tag: "Truckload", price: 250000,  color: "rgb(159, 243, 233)", mat: "ice" },
+      { key: "Cavecrawler", name: "Cavecrawler Wood", wiki: "Cavecrawler_Wood", tag: "Truckload", price: 200000,  color: "rgb(16, 42, 220)",   mat: "neon" },
+      { key: "Gold",        name: "Gold Wood",        wiki: "Gold_Wood",        tag: "Truckload", price: 100000,  color: "rgb(226, 155, 64)",  mat: "wood" },
+      { key: "Zombie",      name: "Zombie Wood",      wiki: "Zombie_Wood",      tag: "Truckload", price: 100000,  color: "rgb(52, 142, 64)",   mat: "wood" },
       { key: "Volcano",     name: "Volcano Wood",     wiki: "Lava_Wood",        tag: "Truckload", price: 45000,  color: "rgb(255, 0, 0)",     mat: "wood" },
-      { key: "Palm",        name: "Palm Wood",        wiki: "Palm_Wood",        tag: "Truckload", price: 50000,  color: "rgb(226, 220, 188)", mat: "wood" },
-      { key: "Snowglow",    name: "Snowglow Wood",    wiki: "Snowglow_Wood",    tag: "Truckload", price: 55000,  color: "rgb(255, 255, 0)",   mat: "neon" },
-      { key: "Koa",         name: "Koa Wood",         wiki: "Koa_Wood",         tag: "Truckload", price: 35000,  color: "rgb(143, 76, 42)",   mat: "wood" },
-      { key: "Walnut",      name: "Walnut Wood",      wiki: "Walnut_Wood",      tag: "Truckload", price: 25000,  color: "rgb(105, 64, 40)",   mat: "wood" },
-      { key: "Fir",         name: "Fir Wood",         wiki: "Fir_Wood",         tag: "Truckload", price: 25000,  color: "rgb(215, 197, 154)", mat: "wood" },
-      { key: "Pine",        name: "Pine Wood",        wiki: "Pine_Wood",        tag: "Truckload", price: 25000,  color: "rgb(215, 197, 154)", mat: "wood" },
-      { key: "Birch",       name: "Birch Wood",       wiki: "Birch_Wood",       tag: "Truckload", price: 20000,  color: "rgb(205, 205, 205)", mat: "wood" },
-      { key: "Cherry",      name: "Cherry Wood",      wiki: "Cherry_Wood",      tag: "Truckload", price: 18000,  color: "rgb(163, 75, 75)",   mat: "wood" },
-      { key: "Elm",         name: "Elm Wood",         wiki: "Elm_Wood",         tag: "Truckload", price: 15000,  color: "rgb(234, 184, 146)", mat: "wood" },
-      { key: "Oak",         name: "Oak Wood",         wiki: "Oak_Wood",         tag: "Truckload", price: 12000,  color: "rgb(204, 142, 105)", mat: "wood" }
+      { key: "Palm",        name: "Palm Wood",        wiki: "Palm_Wood",        tag: "Truckload", price: 200000,  color: "rgb(226, 220, 188)", mat: "wood" },
+      { key: "Snowglow",    name: "Snowglow Wood",    wiki: "Snowglow_Wood",    tag: "Truckload", price: 500000,  color: "rgb(255, 255, 0)",   mat: "neon" },
+      { key: "Koa",         name: "Koa Wood",         wiki: "Koa_Wood",         tag: "Truckload", price: 250000,  color: "rgb(143, 76, 42)",   mat: "wood" },
+      { key: "Walnut",      name: "Walnut Wood",      wiki: "Walnut_Wood",      tag: "Truckload", price: 150000,  color: "rgb(105, 64, 40)",   mat: "wood" },
+      { key: "Fir",         name: "Fir Wood",         wiki: "Fir_Wood",         tag: "Truckload", price: 100000,  color: "rgb(215, 197, 154)", mat: "wood" },
+      { key: "Pine",        name: "Pine Wood",        wiki: "Pine_Wood",        tag: "Truckload", price: 100000,  color: "rgb(215, 197, 154)", mat: "wood" },
+      { key: "Birch",       name: "Birch Wood",       wiki: "Birch_Wood",       tag: "Truckload", price: 100000,  color: "rgb(205, 205, 205)", mat: "wood" },
+      { key: "Cherry",      name: "Cherry Wood",      wiki: "Cherry_Wood",      tag: "Truckload", price: 100000,  color: "rgb(163, 75, 75)",   mat: "wood" },
+      { key: "Elm",         name: "Elm Wood",         wiki: "Elm_Wood",         tag: "Truckload", price: 100000,  color: "rgb(234, 184, 146)", mat: "wood" },
+      { key: "Oak",         name: "Oak Wood",         wiki: "Oak_Wood",         tag: "Truckload", price: 100000,  color: "rgb(204, 142, 105)", mat: "wood" }
     ];
 
     let currentFilter = 'All';
